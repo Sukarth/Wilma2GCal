@@ -1,0 +1,28 @@
+{
+    "name": "wilma2gcal",
+    "version": "1.0.0",
+    "description": "Chrome extension that automatically syncs events from Wilma messages to Google Calendar using AI",
+    "private": true,
+    "author": {
+        "name": "sukarth",
+        "url": "https://github.com/sukarth"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/sukarth/Wilma2GCal.git"
+    },
+    "bugs": {
+        "url": "https://github.com/sukarth/Wilma2GCal/issues"
+    },
+    "homepage": "https://github.com/sukarth/Wilma2GCal#readme",
+    "license": "MIT",
+    "keywords": [
+        "chrome-extension",
+        "wilma",
+        "google-calendar",
+        "ai",
+        "gemini",
+        "automation",
+        "calendar-sync"
+    ]
+}

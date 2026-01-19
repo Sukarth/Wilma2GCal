@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Wilma2GCal Settings</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="options">
+    <div class="container">
+        <header>
+            <h1>🗓️ Wilma2GCal Settings</h1>
+            <p class="subtitle">Configure your automatic event synchronization</p>
+        </header>
+
+        <section class="settings-section">
+            <h2>🔑 API Configuration</h2>
+            <label>
+                Gemini API Key
+                <input id="geminiKey" type="password" placeholder="AIza..." />
+                <span class="hint">Get your API key from <a href="https://aistudio.google.com/app/apikey"
+                        target="_blank">Google AI Studio</a></span>
+            </label>
+        </section>
+
+        <section class="settings-section">
+            <h2>📅 Calendar Settings</h2>
+            <label>
+                Calendar ID
+                <input id="calendarId" type="text" placeholder="auto" />
+                <div class="info-box" style="margin-top: 8px; font-size: 0.9em;">
+                    <strong>📌 Calendar Options:</strong>
+                    <ul style="margin: 6px 0 0 0; padding-left: 20px; line-height: 1.6;">
+                        <li><strong>'auto'</strong> (recommended) - Automatically creates/uses a dedicated "Wilma Events" calendar</li>
+                        <li><strong>'primary'</strong> - Uses your main Google Calendar</li>
+                        <li><strong>Custom ID</strong> - Use a specific calendar (format: <code>abc123@group.calendar.google.com</code>)</li>
+                    </ul>
+                </div>
+            </label>
+        </section>
+
+        <section class="settings-section">
+            <h2>🔄 Sync Settings</h2>
+            <label>
+                Sync Interval (minutes)
+                <input id="syncInterval" type="number" min="5" step="1" placeholder="60" />
+                <span class="hint">Minimum: 5 minutes</span>
+            </label>
+
+            <label>
+                Max messages per sync
+                <input id="maxMessages" type="number" min="1" step="1" placeholder="100" />
+                <span class="hint">Maximum number of messages to process in one sync (default: 100)</span>
+            </label>
+
+            <label class="checkbox">
+                <input id="backgroundEnabled" type="checkbox" />
+                <span>Enable automatic background sync</span>
+            </label>
+
+            <label class="checkbox">
+                <input id="backgroundMode" type="checkbox" />
+                <span>Silent background mode (recommended)</span>
+            </label>
+            <span class="hint">When enabled, syncs without opening Wilma tabs. Requires Wilma credentials below. Falls
+                back to legacy tab mode if login fails.</span>
+        </section>
+
+        <section class="settings-section" id="wilmaCredentialsSection" style="display: none;">
+            <h2>🔐 Wilma Credentials (for Silent Mode)</h2>
+            <div class="warning-box">
+                ⚠️ <strong>Required for silent background mode.</strong> Credentials are encrypted and stored locally in
+                your browser only.
+            </div>
+            <label>
+                Wilma Username
+                <input id="wilmaUsername" type="text" placeholder="Your Wilma username" />
+            </label>
+            <label>
+                Wilma Password
+                <input id="wilmaPassword" type="password" placeholder="Your Wilma password" />
+                <span class="hint">Stored securely using Chrome's storage API. Never sent anywhere except Wilma.</span>
+            </label>
+        </section>
+
+        <button id="save" class="save-btn">💾 Save Settings</button>
+
+        <div class="info-box">
+            <h3>ℹ️ Configuration Notes</h3>
+            <ul>
+                <li><strong>OAuth:</strong> Client ID is configured in manifest.json</li>
+                <li><strong>Customization:</strong> Edit config.js for Wilma URL, timezone, and AI model</li>
+                <li><strong>Privacy:</strong> All data is processed locally in your browser, except data sent to Gemini
+                    AI for processing</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="options.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+{
+    "manifest_version": 3,
+    "name": "Wilma2GCal",
+    "version": "1.0.0",
+    "description": "Automatically sync events from Wilma messages to Google Calendar using AI.",
+    "author": "sukarth",
+    "homepage_url": "https://github.com/sukarth/Wilma2GCal",
+    "permissions": [
+        "storage",
+        "alarms",
+        "identity",
+        "tabs",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://yvkoulut.inschool.fi/*",
+        "https://www.googleapis.com/*"
+    ],
+    "background": {
+        "service_worker": "background.js",
+        "type": "module"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://yvkoulut.inschool.fi/messages*"
+            ],
+            "js": [
+                "config.js",
+                "content-script.js"
+            ]
+        }
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "options_page": "options.html",
+    "oauth2": {
+        "client_id": "875058863455-rsb4d0oug33ellfcc6oh3evsaecf1fn3.apps.googleusercontent.com",
+        "scopes": [
+            "https://www.googleapis.com/auth/calendar.events"
+        ]
+    }
+}

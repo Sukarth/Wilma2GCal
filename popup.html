@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="popup">
+    <h1>Wilma → G Calendar</h1>
+
+    <div id="loginSection" style="display: none;">
+        <p>Sign in with Google to sync events to Calendar.</p>
+        <button id="loginBtn">Sign in with Google</button>
+    </div>
+
+    <div id="syncSection" style="display: none;">
+        <div class="status" id="status">Loading…</div>
+        <button id="syncNow">Sync now</button>
+        <button id="logoutBtn">Sign Out</button>
+    </div>
+
+    <button id="openOptions">Open settings</button>
+    <script src="popup.js"></script>
+</body>
+
+</html>
