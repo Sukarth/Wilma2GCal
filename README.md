@@ -267,8 +267,7 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-
-## 📞 Support
+## 📞 Help
 
 If you encounter any issues or have questions:
 
@@ -276,9 +275,15 @@ If you encounter any issues or have questions:
 2. Search [existing issues](https://github.com/sukarth/Wilma2GCal/issues)
 3. Open a [new issue](https://github.com/sukarth/Wilma2GCal/issues/new) with detailed information
 
-## ⭐️ Show Your Support
+## 💖 Support
 
-> If you find this extension helpful, please consider giving it a star on GitHub!
+If this project helps or saves you time, consider supporting my work, as it keeps projects like this free, open source, and maintained:
+
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Sukarth)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/sukarth)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-☕-FFDD00?logoColor=black)](https://buymeacoffee.com/sukarth)
+
+Can't donate? Starring the repo ⭐, reporting bugs, and sharing the project help just as much!
 
 ---
 
